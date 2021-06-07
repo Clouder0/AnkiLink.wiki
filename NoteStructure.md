@@ -48,9 +48,9 @@ But rather a **Q&A**.
 
 Choose A or choose B...that's a question.  
 
-![screenshot-2](doc/images/screenshot-2)
+![screenshot-2](https://github.com/Clouder0/AnkiLink/blob/main/doc/images/screenshot-2?raw=true)
 
-![screenshot-3](doc/images/screenshot-3)
+![screenshot-3](https://github.com/Clouder0/AnkiLink/blob/main/doc/images/screenshot-3?raw=true)
 
 This is an extended note type that is not included in plain Anki.  
 I imported a modified version of [Monokaicloze](https://github.com/ecator/anki-theme-monokaicloze-radios) to implement this feature.
